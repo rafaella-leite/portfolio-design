@@ -2879,5 +2879,196 @@ footer > a {
   .hero .hero-image img {
   transform: translateY(0%) scale(1.30) !important;
 }
+}
 
+
+
+/* =================================
+   COCA-COLA CAFÉ
+================================= */
+
+.cafe-section {
+  width: 100%;
+  background: #fff;
+  overflow: hidden;
+}
+
+/* TÍTULO */
+
+.cafe-section .cafe-heading {
+  width: 100%;
+  padding: 90px 6% 65px;
+  text-align: center;
+  display: block;
+  color: #32100d;
+}
+
+.cafe-section .cafe-heading .section-eyebrow {
+  display: block;
+  margin-bottom: 20px;
+  color: #a33b2e;
+  font-size: 11px;
+  letter-spacing: 4px;
+}
+
+.cafe-section .cafe-heading h2 {
+  font-family: 'PortfolioFont', sans-serif;
+  font-size: clamp(48px, 7vw, 90px);
+  font-weight: normal;
+  line-height: 1.1;
+  color: #32100d;
+  margin: 0;
+}
+
+.cafe-section .cafe-heading h2 span {
+  color: #c91419;
+}
+
+.cafe-section .cafe-heading p {
+  max-width: 540px;
+  margin: 20px auto 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #777;
+}
+
+/* FUNDO */
+
+.cafe-section .cafe-showcase {
+  width: 100%;
+  min-height: 430px;
+  padding: 35px 3%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-image: url('/images/background-cafe.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: hidden;
+}
+
+/* CONTAINER DOS POSTS */
+
+.cafe-section .cafe-posts {
+  width: 100%;
+  max-width: 1450px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  align-items: center;
+  justify-content: center;
+  gap: -10px !important;
+  margin: 0 auto;
+}
+
+/* CONFIGURAÇÃO GERAL */
+
+.cafe-section .cafe-posts .cafe-post {
+  display: block;
+  height: auto;
+  width: 100%;
+  object-fit: contain;
+  margin: 0;
+  min-width: 0;
+}
+
+/* PRIMEIRO POST: MENOR */
+
+.cafe-section .cafe-posts .cafe-post:nth-child(1) {
+  flex: 0 1 15%;
+  max-width: 210px;
+  max-height: 250px;
+}
+
+/* SEGUNDO POST */
+
+.cafe-section .cafe-posts .cafe-post:nth-child(2) {
+  flex: 0 1 19%;
+  max-width: 260px;
+  max-height: 300px;
+}
+
+/* CELULAR CENTRAL */
+
+.cafe-section .cafe-posts .cafe-post-center {
+  flex: 0 1 22%;
+  max-width: 290px;
+  max-height: 390px;
+  position: relative;
+  z-index: 2;
+  transform: scale(1.05);
+}
+
+/* QUARTO POST */
+
+.cafe-section .cafe-posts .cafe-post:nth-child(4) {
+  flex: 0 1 19%;
+  max-width: 260px;
+  max-height: 300px;
+}
+
+/* ÚLTIMO POST: MENOR */
+
+.cafe-section .cafe-posts .cafe-post:nth-child(5) {
+  flex: 0 1 15%;
+  max-width: 210px;
+  max-height: 250px;
+}
+
+/* =================================
+   RESPONSIVIDADE
+================================= */
+
+@media (max-width: 768px) {
+
+  .cafe-section .cafe-heading {
+    padding: 60px 6% 40px;
+  }
+
+  .cafe-section .cafe-heading h2 {
+    font-size: 43px;
+  }
+
+  .cafe-section .cafe-heading p {
+    font-size: 13px;
+  }
+
+  .cafe-section .cafe-showcase {
+    min-height: 350px;
+    padding: 30px 12px;
+    overflow-x: auto;
+    justify-content: flex-start;
+  }
+
+  .cafe-section .cafe-posts {
+    width: max-content;
+    min-width: auto;
+    gap: 2px !important;
+    justify-content: center;
+  }
+
+  .cafe-section .cafe-posts .cafe-post:nth-child(1),
+  .cafe-section .cafe-posts .cafe-post:nth-child(5) {
+    flex: none;
+    width: 110px;
+    max-width: 110px;
+    max-height: 190px;
+  }
+
+  .cafe-section .cafe-posts .cafe-post:nth-child(2),
+  .cafe-section .cafe-posts .cafe-post:nth-child(4) {
+    flex: none;
+    width: 145px;
+    max-width: 145px;
+    max-height: 230px;
+  }
+
+  .cafe-section .cafe-posts .cafe-post-center {
+    flex: none;
+    width: 180px;
+    max-width: 180px;
+    max-height: 300px;
+    transform: scale(1.03);
+  }
 }
