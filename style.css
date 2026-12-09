@@ -2941,7 +2941,7 @@ footer > a {
   display: flex;
   align-items: center;
   justify-content: center;
-  background-image: url('/images/background-cafe.png');
+  background-image: url('/images/background-cafe.webp');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
